@@ -1,4 +1,4 @@
-﻿namespace DISample.Services;
+﻿namespace DependencyInjectionSample.Services;
 
 public class FakeOtpService : IOtpService
 {
